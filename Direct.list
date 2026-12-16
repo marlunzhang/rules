@@ -1,30 +1,13 @@
 # 域名后缀匹配
-DOMAIN-SUFFIX,board.zash.run.place
-DOMAIN-SUFFIX,api.996444.cn
-DOMAIN-SUFFIX,api.gptapi.us
-DOMAIN-SUFFIX,lovelivegundam.top
-DOMAIN-SUFFIX,dynv6.com
-DOMAIN-SUFFIX,wqwqwq.sbs
-DOMAIN-SUFFIX,xn--ngstr-lra8j.com
-DOMAIN-SUFFIX,googleapis.cn
-DOMAIN-SUFFIX,duckcoding.ai
-DOMAIN-SUFFIX,tailscale.com
-DOMAIN-SUFFIX,foxcode.rjj.cc
-DOMAIN-SUFFIX,code.newcli.com
-DOMAIN-SUFFIX,ikuncode.cc
-DOMAIN-SUFFIX,computetoken.ai
-DOMAIN-SUFFIX,frapi.centos.hk
 DOMAIN-SUFFIX,469893.xyz
 DOMAIN-SUFFIX,sntp.me
 DOMAIN-SUFFIX,hzda.org
+DOMAIN-SUFFIX,sntp.uk
+DOMAIN-SUFFIX,qzyidc.com
+DOMAIN-SUFFIX,alibabacloud.com
+DOMAIN-SUFFIX,eihhu.com
+DOMAIN-SUFFIX,1a1api.top
+DOMAIN-SUFFIX,wuyouyun.com
 # 域名关键字匹配
 DOMAIN-KEYWORD,469893.xyz
 DOMAIN-KEYWORD,gh-proxy
-DOMAIN-KEYWORD,0ms.dev
-DOMAIN-KEYWORD,rethinkdns.com
-DOMAIN-KEYWORD,tailscale
-DOMAIN-KEYWORD,aihub
-DOMAIN-KEYWORD,sidrune.ai
-# IP段匹配
-IP-CIDR,2408:8888::8/128,no-resolve
-IP-CIDR,2408:8899::8/128,no-resolve
