@@ -2,6 +2,6 @@
   "version": 5,
   "rules": [
     { "domain_suffix": [ "sub1.sntp.me", "469893.xyz", "crm.hzda.org" ] },
-    { "domain_keyword": [ "469893.xyz", "gh-proxy", "aihub" ] }
+    { "domain_keyword": [ "469893.xyz", "gh-proxy" ] }
   ]
 }
