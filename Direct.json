@@ -2,23 +2,25 @@
   "version": 5,
   "rules": [
     {
+      "domain_suffix": ["469893.xyz"]
+    },
+    {
       "domain_suffix": [
-        "sntp.me", 
-        "469893.xyz", 
-        "hzda.org", 
-        "bbbs.men", 
-        "nod3.org", 
-        "newsntp.com", 
-        "presntp.uk", 
-        "266nets.com", 
-        "array2026.cc", 
-        "array2026.com", 
-        "greatsoft.net"
+        ".sntp.me", 
+        ".469893.xyz", 
+        ".hzda.org", 
+        ".bbbs.men", 
+        ".nod3.org", 
+        ".newsntp.com", 
+        ".presntp.uk", 
+        ".266nets.com", 
+        ".array2026.cc", 
+        ".array2026.com", 
+        ".greatsoft.net"
       ]
     },
     {
       "domain_keyword": [
-        "469893.xyz",
         "gh-proxy"
       ]
     }
